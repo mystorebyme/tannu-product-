@@ -2,12 +2,12 @@
  "meta": {
   "source": "trustoo",
   "shopId": "73883451696",
-  "syncedAt": "2026-11-29T01:46:32.192Z",
+  "syncedAt": "2026-11-30T02:20:38.457Z",
   "note": "scripts/reviews-sync/fetch-reviews.mjs (GitHub Actions daily) is file ko likhta hai — haath se edit na karein."
  },
  "shop": {
   "rating": 4.8,
-  "count": 1652
+  "count": 1659
  },
  "products": {
   "rang-e-royale-blooming-lehenga-suit-set-10511720087684": {
@@ -1888,8 +1888,17 @@
   },
   "mita-heavy-traditional-embroidered-koti-anarkali-suit-set-15399230865540": {
    "rating": 4.9,
-   "count": 11,
+   "count": 12,
    "reviews": [
+    {
+     "id": "26199708",
+     "author": "Shruti K.",
+     "rating": 5,
+     "body": "Same as shown in the picture, a bit loose according to me but rest is good",
+     "date": "2026-11-19",
+     "verified": true,
+     "photos": []
+    },
     {
      "id": "25914135",
      "author": "nisha N.",
@@ -2457,8 +2466,17 @@
   },
   "beige-shades-crunchy-silk-anarkali-plazo-suit-set": {
    "rating": 4.9,
-   "count": 12,
+   "count": 13,
    "reviews": [
+    {
+     "id": "26196699",
+     "author": "Shalu K.",
+     "rating": 5,
+     "body": "Jaisa kapda tha waisa hee mila. Best website to buy",
+     "date": "2026-11-13",
+     "verified": true,
+     "photos": []
+    },
     {
      "id": "25892506",
      "author": "Divya N.",
@@ -2766,6 +2784,17 @@
    "count": 16,
    "reviews": [
     {
+     "id": "26193824",
+     "author": "Lavanya",
+     "rating": 5,
+     "body": "Amazing suit",
+     "date": "2026-11-06",
+     "verified": true,
+     "photos": [
+      "https://img.trustoo.io/pro/73883451696/2026/11/6/DJKmA4EdF2.jpeg?x-oss-process=style/trustoo_big"
+     ]
+    },
+    {
      "id": "26193086",
      "author": "Priyanka M.",
      "rating": 5,
@@ -2778,17 +2807,6 @@
       "https://img.trustoo.io/pro/73883451696/2026/11/5/c2dJK7NBdb.png?x-oss-process=style/trustoo_big",
       "https://img.trustoo.io/pro/73883451696/2026/11/5/kmt4e7TR2e.png?x-oss-process=style/trustoo_big",
       "https://img.trustoo.io/pro/73883451696/2026/11/5/pTSDZbEFdy.jpg?x-oss-process=style/trustoo_big"
-     ]
-    },
-    {
-     "id": "26193824",
-     "author": "Lavanya",
-     "rating": 5,
-     "body": "Amazing suit",
-     "date": "2026-11-06",
-     "verified": true,
-     "photos": [
-      "https://img.trustoo.io/pro/73883451696/2026/11/6/DJKmA4EdF2.jpeg?x-oss-process=style/trustoo_big"
      ]
     },
     {
@@ -4567,7 +4585,7 @@
   },
   "orange-shades-premium-quality-anarkali-suit-set": {
    "rating": 4.7,
-   "count": 38,
+   "count": 39,
    "reviews": [
     {
      "id": "25908799",
@@ -4593,6 +4611,15 @@
      "rating": 5,
      "body": "I love this suit. Its dupatta is so beautiful nd comfortable to wear.",
      "date": "2026-10-20",
+     "verified": true,
+     "photos": []
+    },
+    {
+     "id": "26198187",
+     "author": "Jitender J.",
+     "rating": 5,
+     "body": "Nice",
+     "date": "2026-11-15",
      "verified": true,
      "photos": []
     },
@@ -8419,8 +8446,21 @@
   },
   "monshika-premium-quality-maroon-anarkali-suit-set": {
    "rating": 4.6,
-   "count": 23,
+   "count": 25,
    "reviews": [
+    {
+     "id": "26199738",
+     "author": "Priya S.",
+     "rating": 5,
+     "body": "Absolutely loved my dress from Liksha! ❤️ It’s truly one of a kind. The fabric is gorgeous, the fit is absolutely perfect, and I received so many compliments wearing it this Diwali.\n\nA big thank you to the team for delivering such a beautiful outfit within such a short turnaround time. Your service has been exceptional!\n\nI loved the first dress so much that I went on to purchase two more! That says it all. Truly grateful for the beautiful experience. ❤️\n\nKeep up the amazing work, Liksha! ✨",
+     "date": "2026-11-19",
+     "verified": true,
+     "photos": [
+      "https://img.trustoo.io/pro/73883451696/2026/11/19/JwxH4HEaXi.jpeg?x-oss-process=style/trustoo_big",
+      "https://img.trustoo.io/pro/73883451696/2026/11/19/TDKw6GerMW.jpeg?x-oss-process=style/trustoo_big",
+      "https://img.trustoo.io/pro/73883451696/2026/11/19/a7etk7nxe3.jpeg?x-oss-process=style/trustoo_big"
+     ]
+    },
     {
      "id": "25736928",
      "author": "Aditi",
@@ -8467,6 +8507,15 @@
       "https://img.trustoo.io/pro/73883451696/2025/12/10/sSSMcHCRRd.jpg?x-oss-process=style/trustoo_big",
       "https://img.trustoo.io/pro/73883451696/2025/12/10/JR2dTMKzEX.jpg?x-oss-process=style/trustoo_big"
      ]
+    },
+    {
+     "id": "26200983",
+     "author": "Ananya D.",
+     "rating": 5,
+     "body": "The dress is amazing",
+     "date": "2026-11-22",
+     "verified": true,
+     "photos": []
     },
     {
      "id": "25669922",
@@ -8645,8 +8694,21 @@
   },
   "nehas-premium-anarkali-suit-set": {
    "rating": 4.7,
-   "count": 57,
+   "count": 58,
    "reviews": [
+    {
+     "id": "26201666",
+     "author": "Sneha S.",
+     "rating": 5,
+     "body": "It is really pretty i loved it. \nThankyou Likshaclothing💗",
+     "date": "2026-11-24",
+     "verified": true,
+     "photos": [
+      "https://img.trustoo.io/pro/73883451696/2026/11/24/w6iKwyQWjJ.jpg?x-oss-process=style/trustoo_big",
+      "https://img.trustoo.io/pro/73883451696/2026/11/24/J8tBbENWdM.jpg?x-oss-process=style/trustoo_big",
+      "https://img.trustoo.io/pro/73883451696/2026/11/24/bH6ry4ZaPF.jpg?x-oss-process=style/trustoo_big"
+     ]
+    },
     {
      "id": "26190626",
      "author": "Arundhati C.",
@@ -15111,8 +15173,19 @@
   },
   "manyata-maroon-red-embroidered-georgette-suit-set": {
    "rating": 4.8,
-   "count": 48,
+   "count": 49,
    "reviews": [
+    {
+     "id": "26200143",
+     "author": "Shuchi C.",
+     "rating": 5,
+     "body": "Amazingg fit , material and fitting . Couldn’t post photos as i  made videos more .",
+     "date": "2026-11-21",
+     "verified": true,
+     "photos": [
+      "https://img.trustoo.io/pro/73883451696/2026/11/21/iJtpT84ErB.jpeg?x-oss-process=style/trustoo_big"
+     ]
+    },
     {
      "id": "24763228",
      "author": "Seju K.",
