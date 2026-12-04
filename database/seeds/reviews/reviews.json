@@ -2,7 +2,7 @@
  "meta": {
   "source": "trustoo",
   "shopId": "73883451696",
-  "syncedAt": "2026-12-03T20:48:55.032Z",
+  "syncedAt": "2026-12-04T10:29:25.633Z",
   "note": "scripts/reviews-sync/fetch-reviews.mjs (GitHub Actions daily) is file ko likhta hai — haath se edit na karein."
  },
  "shop": {
@@ -252,6 +252,15 @@
    "count": 6,
    "reviews": [
     {
+     "id": "26157627",
+     "author": "riddhi",
+     "rating": 5,
+     "body": "It's very nice dress perfect for any occasion.... 🥰❤️❤️❤️",
+     "date": "2026-09-02",
+     "verified": true,
+     "photos": []
+    },
+    {
      "id": "26157954",
      "author": "aasha.m",
      "rating": 5,
@@ -270,6 +279,15 @@
      "photos": []
     },
     {
+     "id": "26157628",
+     "author": "gouri",
+     "rating": 5,
+     "body": "“Absolutely loved this product!",
+     "date": "2026-09-02",
+     "verified": true,
+     "photos": []
+    },
+    {
      "id": "26157957",
      "author": "namu.s",
      "rating": 5,
@@ -279,29 +297,11 @@
      "photos": []
     },
     {
-     "id": "26157627",
-     "author": "riddhi",
-     "rating": 5,
-     "body": "It's very nice dress perfect for any occasion.... 🥰❤️❤️❤️",
-     "date": "2026-09-02",
-     "verified": true,
-     "photos": []
-    },
-    {
      "id": "26157956",
      "author": "jiya.f",
      "rating": 4,
      "body": "The dress was very preetyyyy. So comfortable best dress ever",
      "date": "2026-09-03",
-     "verified": true,
-     "photos": []
-    },
-    {
-     "id": "26157628",
-     "author": "gouri",
-     "rating": 5,
-     "body": "“Absolutely loved this product!",
-     "date": "2026-09-02",
      "verified": true,
      "photos": []
     }
@@ -2784,17 +2784,6 @@
    "count": 16,
    "reviews": [
     {
-     "id": "26193824",
-     "author": "Lavanya",
-     "rating": 5,
-     "body": "Amazing suit",
-     "date": "2026-11-06",
-     "verified": true,
-     "photos": [
-      "https://img.trustoo.io/pro/73883451696/2026/11/6/DJKmA4EdF2.jpeg?x-oss-process=style/trustoo_big"
-     ]
-    },
-    {
      "id": "26193086",
      "author": "Priyanka M.",
      "rating": 5,
@@ -2807,6 +2796,17 @@
       "https://img.trustoo.io/pro/73883451696/2026/11/5/c2dJK7NBdb.png?x-oss-process=style/trustoo_big",
       "https://img.trustoo.io/pro/73883451696/2026/11/5/kmt4e7TR2e.png?x-oss-process=style/trustoo_big",
       "https://img.trustoo.io/pro/73883451696/2026/11/5/pTSDZbEFdy.jpg?x-oss-process=style/trustoo_big"
+     ]
+    },
+    {
+     "id": "26193824",
+     "author": "Lavanya",
+     "rating": 5,
+     "body": "Amazing suit",
+     "date": "2026-11-06",
+     "verified": true,
+     "photos": [
+      "https://img.trustoo.io/pro/73883451696/2026/11/6/DJKmA4EdF2.jpeg?x-oss-process=style/trustoo_big"
      ]
     },
     {
