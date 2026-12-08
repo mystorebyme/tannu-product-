@@ -2,7 +2,7 @@
  "meta": {
   "source": "trustoo",
   "shopId": "73883451696",
-  "syncedAt": "2026-12-07T02:10:37.718Z",
+  "syncedAt": "2026-12-08T06:57:14.915Z",
   "note": "scripts/reviews-sync/fetch-reviews.mjs (GitHub Actions daily) is file ko likhta hai — haath se edit na karein."
  },
  "shop": {
@@ -2882,15 +2882,6 @@
      "photos": []
     },
     {
-     "id": "26158366",
-     "author": "Shiva S.",
-     "rating": 5,
-     "body": "Love it",
-     "date": "2026-09-08",
-     "verified": true,
-     "photos": []
-    },
-    {
      "id": "25892494",
      "author": "nisha V.",
      "rating": 5,
@@ -2932,6 +2923,15 @@
      "rating": 5,
      "body": "I love it",
      "date": "2026-08-25",
+     "verified": true,
+     "photos": []
+    },
+    {
+     "id": "26158366",
+     "author": "Shiva S.",
+     "rating": 5,
+     "body": "Love it",
+     "date": "2026-09-08",
      "verified": true,
      "photos": []
     }
