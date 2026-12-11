@@ -2,7 +2,7 @@
  "meta": {
   "source": "trustoo",
   "shopId": "73883451696",
-  "syncedAt": "2026-12-09T05:14:00.410Z",
+  "syncedAt": "2026-12-10T09:07:59.539Z",
   "note": "scripts/reviews-sync/fetch-reviews.mjs (GitHub Actions daily) is file ko likhta hai — haath se edit na karein."
  },
  "shop": {
@@ -7332,15 +7332,6 @@
      "photos": []
     },
     {
-     "id": "26159043",
-     "author": "pooja",
-     "rating": 5,
-     "body": "Super same as a picture",
-     "date": "2026-09-09",
-     "verified": true,
-     "photos": []
-    },
-    {
      "id": "25857626",
      "author": "kumkum.",
      "rating": 5,
@@ -7428,6 +7419,15 @@
      "rating": 5,
      "body": "NICE DRESS AND FABRIC IS VERY COMFORTABLE...",
      "date": "2026-02-18",
+     "verified": true,
+     "photos": []
+    },
+    {
+     "id": "26159043",
+     "author": "pooja",
+     "rating": 5,
+     "body": "Super same as a picture",
+     "date": "2026-09-09",
      "verified": true,
      "photos": []
     },
@@ -8942,15 +8942,6 @@
      "photos": []
     },
     {
-     "id": "26196341",
-     "author": "Shruti J.",
-     "rating": 5,
-     "body": "Really love the suit ❤️ looking forward for new collection",
-     "date": "2026-11-12",
-     "verified": true,
-     "photos": []
-    },
-    {
      "id": "25623166",
      "author": "Angel G.",
      "rating": 4,
@@ -8960,6 +8951,15 @@
      "photos": [
       "https://img.trustoo.io/pro/73883451696/2025/4/17/rDAQ8ZNcWJ.jpg?x-oss-process=style/trustoo_big"
      ]
+    },
+    {
+     "id": "26196341",
+     "author": "Shruti J.",
+     "rating": 5,
+     "body": "Really love the suit ❤️ looking forward for new collection",
+     "date": "2026-11-12",
+     "verified": true,
+     "photos": []
     },
     {
      "id": "26194746",
