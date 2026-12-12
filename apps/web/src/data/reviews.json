@@ -2,12 +2,12 @@
  "meta": {
   "source": "trustoo",
   "shopId": "73883451696",
-  "syncedAt": "2026-12-10T09:07:59.539Z",
+  "syncedAt": "2026-12-11T10:43:48.526Z",
   "note": "scripts/reviews-sync/fetch-reviews.mjs (GitHub Actions daily) is file ko likhta hai — haath se edit na karein."
  },
  "shop": {
   "rating": 4.8,
-  "count": 1672
+  "count": 1673
  },
  "products": {
   "rang-e-royale-blooming-lehenga-suit-set-10511720087684": {
@@ -1810,8 +1810,17 @@
   },
   "raumya-neon-elegant-sharara-suit-set": {
    "rating": 4.9,
-   "count": 8,
+   "count": 9,
    "reviews": [
+    {
+     "id": "26205023",
+     "author": "Prachi",
+     "rating": 5,
+     "body": "Amazing, very pretty",
+     "date": "2026-12-08",
+     "verified": true,
+     "photos": []
+    },
     {
      "id": "26107749",
      "author": "Harvi K.",
@@ -2784,6 +2793,17 @@
    "count": 16,
    "reviews": [
     {
+     "id": "26193824",
+     "author": "Lavanya",
+     "rating": 5,
+     "body": "Amazing suit",
+     "date": "2026-11-06",
+     "verified": true,
+     "photos": [
+      "https://img.trustoo.io/pro/73883451696/2026/11/6/DJKmA4EdF2.jpeg?x-oss-process=style/trustoo_big"
+     ]
+    },
+    {
      "id": "26193086",
      "author": "Priyanka M.",
      "rating": 5,
@@ -2796,17 +2816,6 @@
       "https://img.trustoo.io/pro/73883451696/2026/11/5/c2dJK7NBdb.png?x-oss-process=style/trustoo_big",
       "https://img.trustoo.io/pro/73883451696/2026/11/5/kmt4e7TR2e.png?x-oss-process=style/trustoo_big",
       "https://img.trustoo.io/pro/73883451696/2026/11/5/pTSDZbEFdy.jpg?x-oss-process=style/trustoo_big"
-     ]
-    },
-    {
-     "id": "26193824",
-     "author": "Lavanya",
-     "rating": 5,
-     "body": "Amazing suit",
-     "date": "2026-11-06",
-     "verified": true,
-     "photos": [
-      "https://img.trustoo.io/pro/73883451696/2026/11/6/DJKmA4EdF2.jpeg?x-oss-process=style/trustoo_big"
      ]
     },
     {
