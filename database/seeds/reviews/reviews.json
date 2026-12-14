@@ -2,7 +2,7 @@
  "meta": {
   "source": "trustoo",
   "shopId": "73883451696",
-  "syncedAt": "2026-12-13T08:56:42.877Z",
+  "syncedAt": "2026-12-14T09:16:30.006Z",
   "note": "scripts/reviews-sync/fetch-reviews.mjs (GitHub Actions daily) is file ko likhta hai — haath se edit na karein."
  },
  "shop": {
@@ -2793,17 +2793,6 @@
    "count": 16,
    "reviews": [
     {
-     "id": "26193824",
-     "author": "Lavanya",
-     "rating": 5,
-     "body": "Amazing suit",
-     "date": "2026-11-06",
-     "verified": true,
-     "photos": [
-      "https://img.trustoo.io/pro/73883451696/2026/11/6/DJKmA4EdF2.jpeg?x-oss-process=style/trustoo_big"
-     ]
-    },
-    {
      "id": "26193086",
      "author": "Priyanka M.",
      "rating": 5,
@@ -2816,6 +2805,17 @@
       "https://img.trustoo.io/pro/73883451696/2026/11/5/c2dJK7NBdb.png?x-oss-process=style/trustoo_big",
       "https://img.trustoo.io/pro/73883451696/2026/11/5/kmt4e7TR2e.png?x-oss-process=style/trustoo_big",
       "https://img.trustoo.io/pro/73883451696/2026/11/5/pTSDZbEFdy.jpg?x-oss-process=style/trustoo_big"
+     ]
+    },
+    {
+     "id": "26193824",
+     "author": "Lavanya",
+     "rating": 5,
+     "body": "Amazing suit",
+     "date": "2026-11-06",
+     "verified": true,
+     "photos": [
+      "https://img.trustoo.io/pro/73883451696/2026/11/6/DJKmA4EdF2.jpeg?x-oss-process=style/trustoo_big"
      ]
     },
     {
@@ -5533,15 +5533,6 @@
      "photos": []
     },
     {
-     "id": "26190493",
-     "author": "Gurpreet K.",
-     "rating": 4,
-     "body": "Good",
-     "date": "2026-10-21",
-     "verified": true,
-     "photos": []
-    },
-    {
      "id": "25829883",
      "author": "Mohini M.",
      "rating": 5,
@@ -5592,6 +5583,15 @@
      "rating": 5,
      "body": "I just love this outfit 😍",
      "date": "2025-12-21",
+     "verified": true,
+     "photos": []
+    },
+    {
+     "id": "26190493",
+     "author": "Gurpreet K.",
+     "rating": 4,
+     "body": "Good",
+     "date": "2026-10-21",
      "verified": true,
      "photos": []
     },
@@ -8842,21 +8842,21 @@
      ]
     },
     {
-     "id": "26190626",
-     "author": "Arundhati C.",
-     "rating": 4,
-     "body": "I purchased this anarkali suit for my Durga pooja special dance performance.. it's really so elegant n beautiful..I have only one lil complaint about the flayer..jitna flayer add me dikhaya gya hai utna nhi hai real me..plz work on it otherwise ye suit bahut beautiful hai..",
-     "date": "2026-10-21",
-     "verified": true,
-     "photos": []
-    },
-    {
      "id": "25793942",
      "author": "Aastha A.",
      "rating": 5,
      "title": "Bahut khushi hui 🤩",
      "body": "The dress is superb elegant and the material is rich loved the dress totally worth the money Delivery time se pehle hi mil gaya, packaging bhi safe thi. Bahut khushi hui 🤩💯",
      "date": "2025-11-09",
+     "verified": true,
+     "photos": []
+    },
+    {
+     "id": "26190626",
+     "author": "Arundhati C.",
+     "rating": 4,
+     "body": "I purchased this anarkali suit for my Durga pooja special dance performance.. it's really so elegant n beautiful..I have only one lil complaint about the flayer..jitna flayer add me dikhaya gya hai utna nhi hai real me..plz work on it otherwise ye suit bahut beautiful hai..",
+     "date": "2026-10-21",
      "verified": true,
      "photos": []
     },
