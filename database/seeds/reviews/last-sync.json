@@ -18,7 +18,7 @@
   "/apps/trustoo/api/v1/reviews/add_review_via_shopify → 500 https://www.likshaclothing.com/apps/trustoo/ap",
   "/apps/trustoo/api/v1/reviews/collect_event → 500 https://www.likshaclothing.com/apps/trustoo/ap"
  ],
- "at": "2026-12-15T15:10:32.733Z",
+ "at": "2026-12-16T09:22:42.056Z",
  "endpointNames": [
   "collect",
   "get_product_list",
