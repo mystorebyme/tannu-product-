@@ -2,12 +2,12 @@
  "meta": {
   "source": "trustoo",
   "shopId": "73883451696",
-  "syncedAt": "2026-12-19T23:39:22.106Z",
+  "syncedAt": "2026-12-21T00:02:30.259Z",
   "note": "scripts/reviews-sync/fetch-reviews.mjs (GitHub Actions daily) is file ko likhta hai — haath se edit na karein."
  },
  "shop": {
   "rating": 4.8,
-  "count": 1674
+  "count": 1675
  },
  "products": {
   "rang-e-royale-blooming-lehenga-suit-set-10511720087684": {
@@ -4209,9 +4209,18 @@
    ]
   },
   "nehas-pink-slit-suit-set": {
-   "rating": 4.5,
-   "count": 6,
+   "rating": 4.6,
+   "count": 7,
    "reviews": [
+    {
+     "id": "26207218",
+     "author": "Ankita S.",
+     "rating": 5,
+     "body": "I love it .the sharara suit is just awesome  i really love it thankyou liksha clothing....",
+     "date": "2026-12-20",
+     "verified": true,
+     "photos": []
+    },
     {
      "id": "25856159",
      "author": "USHA A.",
