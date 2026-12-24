@@ -2,7 +2,7 @@
  "meta": {
   "source": "trustoo",
   "shopId": "73883451696",
-  "syncedAt": "2026-12-22T02:29:08.240Z",
+  "syncedAt": "2026-12-23T00:53:41.550Z",
   "note": "scripts/reviews-sync/fetch-reviews.mjs (GitHub Actions daily) is file ko likhta hai — haath se edit na karein."
  },
  "shop": {
@@ -1435,15 +1435,6 @@
      "photos": []
     },
     {
-     "id": "26161137",
-     "author": "Kritika R.",
-     "rating": 5,
-     "body": "Very beautiful",
-     "date": "2026-09-17",
-     "verified": true,
-     "photos": []
-    },
-    {
      "id": "26056525",
      "author": "PRITI M.",
      "rating": 5,
@@ -1566,6 +1557,15 @@
      "rating": 5,
      "body": "Gorgious look after wearing the dress ♥️",
      "date": "2026-08-16",
+     "verified": true,
+     "photos": []
+    },
+    {
+     "id": "26161137",
+     "author": "Kritika R.",
+     "rating": 5,
+     "body": "Very beautiful",
+     "date": "2026-09-17",
      "verified": true,
      "photos": []
     },
@@ -2196,15 +2196,6 @@
      "photos": []
     },
     {
-     "id": "26169322",
-     "author": "Roopa M.",
-     "rating": 5,
-     "body": "Awesome",
-     "date": "2026-09-29",
-     "verified": true,
-     "photos": []
-    },
-    {
      "id": "25895819",
      "author": "priti R.",
      "rating": 5,
@@ -2273,6 +2264,15 @@
      "rating": 5,
      "body": "Nice product from Liksha Clothing It's really value for my money.💓",
      "date": "2026-04-09",
+     "verified": true,
+     "photos": []
+    },
+    {
+     "id": "26169322",
+     "author": "Roopa M.",
+     "rating": 5,
+     "body": "Awesome",
+     "date": "2026-09-29",
      "verified": true,
      "photos": []
     },
@@ -7905,15 +7905,6 @@
      ]
     },
     {
-     "id": "26161504",
-     "author": "Ashok",
-     "rating": 5,
-     "body": "Amezing Dress thank you for liksha clothing 😍😍",
-     "date": "2026-09-19",
-     "verified": true,
-     "photos": []
-    },
-    {
      "id": "25667452",
      "author": "Karme R.",
      "rating": 5,
@@ -8171,6 +8162,15 @@
      "rating": 5,
      "body": "Good product, fabric is very comfortable and also vibrant",
      "date": "2025-09-12",
+     "verified": true,
+     "photos": []
+    },
+    {
+     "id": "26161504",
+     "author": "Ashok",
+     "rating": 5,
+     "body": "Amezing Dress thank you for liksha clothing 😍😍",
+     "date": "2026-09-19",
      "verified": true,
      "photos": []
     },
