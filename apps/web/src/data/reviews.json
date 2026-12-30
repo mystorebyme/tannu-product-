@@ -2,12 +2,12 @@
  "meta": {
   "source": "trustoo",
   "shopId": "73883451696",
-  "syncedAt": "2026-12-28T00:25:47.471Z",
+  "syncedAt": "2026-12-29T03:19:05.954Z",
   "note": "scripts/reviews-sync/fetch-reviews.mjs (GitHub Actions daily) is file ko likhta hai — haath se edit na karein."
  },
  "shop": {
   "rating": 4.8,
-  "count": 1676
+  "count": 1678
  },
  "products": {
   "rang-e-royale-blooming-lehenga-suit-set-10511720087684": {
@@ -1435,15 +1435,6 @@
    "count": 19,
    "reviews": [
     {
-     "id": "26165454",
-     "author": "Renuka",
-     "rating": 5,
-     "body": "Bhut acha hai",
-     "date": "2026-09-23",
-     "verified": true,
-     "photos": []
-    },
-    {
      "id": "26056525",
      "author": "PRITI M.",
      "rating": 5,
@@ -1575,6 +1566,15 @@
      "rating": 5,
      "body": "Very beautiful",
      "date": "2026-09-17",
+     "verified": true,
+     "photos": []
+    },
+    {
+     "id": "26165454",
+     "author": "Renuka",
+     "rating": 5,
+     "body": "Bhut acha hai",
+     "date": "2026-09-23",
      "verified": true,
      "photos": []
     },
@@ -4936,15 +4936,6 @@
      "photos": []
     },
     {
-     "id": "26189240",
-     "author": "Bhawna G. B.",
-     "rating": 4,
-     "body": "I liked it. I ordered 40 size but it's quite big.",
-     "date": "2026-10-13",
-     "verified": true,
-     "photos": []
-    },
-    {
      "id": "25824563",
      "author": "Preeti",
      "rating": 5,
@@ -5013,6 +5004,15 @@
      "rating": 5,
      "body": "Best....as like in picture",
      "date": "2026-05-12",
+     "verified": true,
+     "photos": []
+    },
+    {
+     "id": "26189240",
+     "author": "Bhawna G. B.",
+     "rating": 4,
+     "body": "I liked it. I ordered 40 size but it's quite big.",
+     "date": "2026-10-13",
      "verified": true,
      "photos": []
     },
@@ -6469,8 +6469,20 @@
   },
   "classic-pink-anarkali-suit-set-15408494084228": {
    "rating": 4.9,
-   "count": 11,
+   "count": 12,
    "reviews": [
+    {
+     "id": "26207778",
+     "author": "Disha M.",
+     "rating": 5,
+     "body": "Looking soo muchhh beautiful ❤️",
+     "date": "2026-12-25",
+     "verified": true,
+     "photos": [
+      "https://img.trustoo.io/pro/73883451696/2026/12/25/aDpXcJd6i8.jpg?x-oss-process=style/trustoo_big",
+      "https://img.trustoo.io/pro/73883451696/2026/12/25/WJ6KD36J5R.jpg?x-oss-process=style/trustoo_big"
+     ]
+    },
     {
      "id": "25768366",
      "author": "Anshika C.",
@@ -6582,17 +6594,6 @@
    "count": 20,
    "reviews": [
     {
-     "id": "26165456",
-     "author": "Priya B.",
-     "rating": 5,
-     "body": "Soooo Beutiful Dress 🥹❤️☺️\nThank you sooo much liksha clothing.",
-     "date": "2026-09-23",
-     "verified": true,
-     "photos": [
-      "https://img.trustoo.io/pro/73883451696/2026/9/23/mRWrYPSEzW.jpg?x-oss-process=style/trustoo_big"
-     ]
-    },
-    {
      "id": "25716236",
      "author": "Pragati S.",
      "rating": 5,
@@ -6603,6 +6604,17 @@
       "https://img.trustoo.io/pro/73883451696/2025/9/18/P4ZQtdRaSw.jpg?x-oss-process=style/trustoo_big",
       "https://img.trustoo.io/pro/73883451696/2025/9/18/RjwRc5c8TY.jpg?x-oss-process=style/trustoo_big",
       "https://img.trustoo.io/pro/73883451696/2025/9/18/4jtmTP5kzp.jpg?x-oss-process=style/trustoo_big"
+     ]
+    },
+    {
+     "id": "26165456",
+     "author": "Priya B.",
+     "rating": 5,
+     "body": "Soooo Beutiful Dress 🥹❤️☺️\nThank you sooo much liksha clothing.",
+     "date": "2026-09-23",
+     "verified": true,
+     "photos": [
+      "https://img.trustoo.io/pro/73883451696/2026/9/23/mRWrYPSEzW.jpg?x-oss-process=style/trustoo_big"
      ]
     },
     {
@@ -12263,8 +12275,19 @@
   },
   "liksha-maroon-red-embroidered-georgette-suit-set101": {
    "rating": 4.7,
-   "count": 10,
+   "count": 11,
    "reviews": [
+    {
+     "id": "26208108",
+     "author": "Akshita J.",
+     "rating": 5,
+     "body": "Thankyou for the beautiful dress",
+     "date": "2026-12-28",
+     "verified": true,
+     "photos": [
+      "https://img.trustoo.io/pro/73883451696/2026/12/28/FYYjWT6z8C.jpg?x-oss-process=style/trustoo_big"
+     ]
+    },
     {
      "id": "24806742",
      "author": "gauri H.",
